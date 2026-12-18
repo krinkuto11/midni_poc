@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verificador MiDNI</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Prueba de concepto</p>
+      <h1>Verificador MiDNI</h1>
+      <p>Escanea el QR que muestra el móvil para comprobar su firma, caducidad y el estado del certificado.</p>
+    </header>
+    <div class="columns">
+      <section class="card" aria-labelledby="camera-title">
+        <h2 id="camera-title">Webcam</h2>
+        <div class="preview">
+          <video autoplay muted playsinline hidden></video>
+          <div class="guide" aria-hidden="true"></div>
+        </div>
+        <div class="actions">
+          <label>Tipo de QR
+            <select id="mode">
+              <option value="production">MiDNI real</option>
+              <option value="test">Ejemplo oficial</option>
+            </select>
+          </label>
+          <button id="start" type="button">Activar webcam</button>
+          <button id="stop" type="button" class="secondary" hidden>Detener</button>
+        </div>
+        <p id="camera-status" role="status">Coloca el QR dentro del recuadro y evita los reflejos.</p>
+      </section>
+      <div class="side">
+        <section class="card" aria-labelledby="result-title">
+          <h2 id="result-title">Resultado</h2>
+          <div id="result" aria-live="polite">
+            <p class="verdict">Esperando un QR</p>
+          </div>
+          <p class="note">Titularidad sin comprobar.</p>
+        </section>
+        <section class="card" aria-labelledby="samples-title">
+          <h2 id="samples-title">Ejemplos oficiales</h2>
+          <p>Pruébalos aquí o abre la imagen en otro dispositivo y escanéala en modo «Ejemplo oficial».</p>
+          <label>Perfil
+            <select id="profile">
+              <option value="age">Mayoría de edad</option>
+              <option value="simple">DNI simple</option>
+              <option value="full">DNI completo</option>
+            </select>
+          </label>
+          <ul id="samples"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

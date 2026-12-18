@@ -1,0 +1,23 @@
+{
+  "name": "midni",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "jpeg2000": "^1.1.1",
+    "pngjs": "^7.0.0",
+    "zxing-wasm": "^3.1.9"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}
